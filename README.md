@@ -1,4 +1,4 @@
-# support-this <img src="docs/support-this-animated-logo.svg" align ="right" alt="" width ="150"/>
+# support-this <picture><source media="(prefers-color-scheme: dark)" srcset="docs/support-this-animated-logo-dark.svg"><img src="docs/support-this-animated-logo.svg" align ="right" alt="" width ="150"/></picture>
 
 A Quarto extension to add crowdfunding and sponsorship links to your Quarto documents to support your content creation.
 

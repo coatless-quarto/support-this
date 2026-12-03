@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/support-this/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "support-this-animated-logo.svg"
-    logo-alt: "A hexagon logo for the support-this extension."
+    logo:
+      light:
+        path: "support-this-animated-logo.svg"
+        alt: "A hexagon logo for the support-this extension."
+      dark:
+        path: "support-this-animated-logo-dark.svg"
+        alt: "A hexagon logo for the support-this extension."
     style: "floating"
     search: true
     tools:
